@@ -43,7 +43,18 @@ ENV/
 env.bak/
 venv.bak/
 
-# LaTeX auxiliary / build artifacts (preserves main.pdf and .tex source)
+# PDFs, presentations, and documents
+*.pdf
+*.ppt
+*.pptx
+*.key
+*.odp
+
+# LaTeX source and compilation artifacts
+*.tex
+*.cls
+*.sty
+*.bib
 *.aux
 *.bbl
 *.blg
@@ -58,6 +69,10 @@ venv.bak/
 *.toc
 *.vrb
 missfont.log
+
+# Presentation guides, internal notes & walkthroughs
+conference_presentation_guide.md
+walkthrough.md
 
 # Scratch, backups, and temporary directories
 scratch/

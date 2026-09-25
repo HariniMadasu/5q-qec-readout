@@ -133,14 +133,6 @@ $$\text{CI}_{95\%} = \frac{\hat{p} + \frac{z^2}{2N} \pm z \sqrt{\frac{\hat{p}(1-
 ├── requirements.txt                    # Python dependency requirements
 ├── README.md                           # Project documentation
 ├── LICENSE                             # MIT Open-Source License
-├── main.tex                            # IEEE conference paper source (LaTeX)
-├── main.pdf                            # Compiled IEEE conference paper
-├── IEEEtran.cls                        # IEEE conference LaTeX class file
-├── cite.sty                            # LaTeX citation style
-├── xcolor.sty                          # LaTeX color style
-├── qec_optimized_5min.pptx             # Conference presentation slide deck (5-min format)
-├── conference_presentation_guide.md    # Conference & poster preparation guide
-├── walkthrough.md                      # Technical architecture walkthrough
 │
 ├── qec/                                # Quantum Error Correction core
 │   ├── encoder.py                      # Logical codeword generators & statevectors
@@ -308,15 +300,12 @@ tests/test_readout.py::test_multiplexing_and_demodulation_noiseless_4ancillas PA
 
 ---
 
-## 📄 Manuscript & Presentation
+## 📄 Research Paper & Conference
 
+This codebase is the open-source implementation accompanying the research work:
+- **Title**: *Cross-Layer Simulation of Five-Qubit Quantum Error Correction with Multiplexed Dispersive Syndrome Readout*
 - **Conference**: IEEE Bangalore Section — Quantum Colloquium
-- **Paper Title**: *Cross-Layer Simulation of Five-Qubit Quantum Error Correction with Multiplexed Dispersive Syndrome Readout*
-- **Paper Source & PDF**:
-  - LaTeX source: [`main.tex`](main.tex)
-  - Compiled paper: [`main.pdf`](main.pdf)
-- **Slide Deck**: [`qec_optimized_5min.pptx`](qec_optimized_5min.pptx)
-- **Presentation Guide**: [`conference_presentation_guide.md`](conference_presentation_guide.md)
+- **Authors**: Vadrangi Vishal Kumar & Harini Madasu (Central University of Karnataka)
 
 ---
 

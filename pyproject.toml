@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "five-qubit-qec-readout"
+version = "1.0.0"
+description = "5-Qubit Quantum Error Correction with Frequency-Multiplexed Readout Simulation"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Quantum Research Team" }
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "matplotlib>=3.7.0",
+    "qiskit>=1.0.0",
+    "qiskit-aer>=0.14.0",
+    "pytest>=7.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

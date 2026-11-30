@@ -323,7 +323,7 @@ If you use this simulation framework in your research, please cite:
 
 ```bibtex
 @inproceedings{kumar2026crosslayer,
-  author    = {Kumar, Vadrangi Vishal and Madasu, Harini},
+  author    = {Vadrangi Vishal kumar, Madasu Harini},
   title     = {Cross-Layer Simulation of Five-Qubit Quantum Error Correction with Multiplexed Dispersive Syndrome Readout},
   booktitle = {IEEE Bangalore Section Quantum Colloquium},
   year      = {2026},
